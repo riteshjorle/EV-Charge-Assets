@@ -94,7 +94,13 @@ The EV Charge web application provides access to station discovery, cost compari
 
 Live Website:
 
-"Visit EV Charge Web Application" (https://ev-charging-station-finder-project.onrender.com)
+Visit EV Charge Web Application :
+
+<p align="center">
+  <a href="https://ev-charging-station-finder-project-1.onrender.com/">
+    <img src="https://img.shields.io/badge/Visit%20Website-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website">
+  </a>
+</p>
 
 ---
 
@@ -102,9 +108,13 @@ Live Website:
 
 EV Charge is also available as an Android application.
 
-Download APK:
+Download EV Charge for Android :
 
-"Download EV Charge for Android" (https://github.com/riteshjorle/EV-Charge-App-Downloads/raw/refs/heads/main/EV-Charge.apk)
+<p align="center">
+  <a href="https://github.com/riteshjorle/EV-Charge-App-Downloads/raw/refs/heads/main/EV-Charge.apk">
+    <img src="https://img.shields.io/badge/Download%20Android%20App-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK">
+  </a>
+</p>
 
 Note: Android may display security warnings when installing APK files downloaded outside the Google Play Store.
 
