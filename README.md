@@ -96,7 +96,7 @@ Live Website:
 
 Visit EV Charge Web Application :
 
-<p align="center">
+<p align="left">
   <a href="https://ev-charging-station-finder-project-1.onrender.com/">
     <img src="https://img.shields.io/badge/Visit%20Website-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website">
   </a>
@@ -110,7 +110,7 @@ EV Charge is also available as an Android application.
 
 Download EV Charge for Android :
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/riteshjorle/EV-Charge-App-Downloads/raw/refs/heads/main/EV-Charge.apk">
     <img src="https://img.shields.io/badge/Download%20Android%20App-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK">
   </a>
