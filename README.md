@@ -3,7 +3,7 @@
 Electric Vehicle Charging Station Finder, Cost Comparison & Booking System
 
 <p align="center">
-  <img src="./ev-charge-logo.png" alt="EV Charge Logo" width="250">
+  <img src="./EV-Charge-App-Logo.jpeg" alt="EV Charge Logo" width="250">
 </p><p align="center">
   <strong>Find Charging Stations • Compare Costs • Submit Booking Requests</strong>
 </p><p align="center">
@@ -122,28 +122,6 @@ MongoDB| Database
 Leaflet| Interactive maps
 Capacitor| Android application integration
 Git & GitHub| Version control
-
----
-
-📸 Project Screenshots
-
-Screenshots of the application will be showcased here.
-
-Website
-
-- Home Page
-- Charging Station Map
-- Cost Calculator
-- My Bookings
-- User Profile
-- Admin Dashboard
-
-Android Application
-
-- App Home Screen
-- Station Finder
-- Charging Station Details
-- Mobile Interface
 
 ---
 
