@@ -3,9 +3,9 @@
 Electric Vehicle Charging Station Finder, Cost Comparison & Booking System
 
 <p align="center">
-  <img src="./EV-Charge-App-Logo.jpeg" alt="EV Charge Logo" width="550" height="550">
-  <img src="./EV-Charge-Website-Favicon.jpeg" alt="EV Charge Logo" width="550" height="550">
-</p><p align="center">
+  <img src="./EV-Charge-App-Logo.jpeg" alt="EV Charge App Logo" height="250">
+  <img src="./EV-Charge-Website-Favicon.jpeg" alt="EV Charge Website Favicon" height="250">
+</p>
   <strong>Find Charging Stations • Compare Costs • Submit Booking Requests</strong>
 </p><p align="center">
   <img src="https://img.shields.io/badge/Platform-Web%20%7C%20Android-brightgreen">
