@@ -4,6 +4,7 @@ Electric Vehicle Charging Station Finder, Cost Comparison & Booking System
 
 <p align="center">
   <img src="./EV-Charge-App-Logo.jpeg" alt="EV Charge Logo" width="250">
+  <img src="./EV-Charge-Website-Favicon.jpeg" alt="EV Charge Logo" width="250">
 </p><p align="center">
   <strong>Find Charging Stations • Compare Costs • Submit Booking Requests</strong>
 </p><p align="center">
